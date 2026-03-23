@@ -1,0 +1,18 @@
+{
+  "cwd": "F:\\Users\\Administrator\\Desktop\\WorkField\\lingqin-demo",
+  "type": [
+    "web"
+  ],
+  "name": "lingqin-demo",
+  "framework": "vue",
+  "template": "tabs",
+  "cssPreProcessor": "less",
+  "bundler": "vite",
+  "theming": {
+    "customColor": false,
+    "color": "#007aff",
+    "darkMode": false,
+    "iconFonts": true
+  },
+  "customBuild": false
+}
